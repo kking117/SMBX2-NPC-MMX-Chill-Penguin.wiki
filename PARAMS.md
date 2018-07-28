@@ -53,31 +53,31 @@ chillpenguin.USEHEALTHBAR | Determines if the health bar graphic should be displ
 chillpenguin.DESPAWN | Determines if Chill Penguins can despawn when off screen.
 
 # Damage and Health
-Parameter | Comment/Function
------------- | -------------
-chillpenguin.MAXHP | Chill Penguin's maximum health.
-chillpenguin.IFRAMES | How long Chill Penguin is invincible to damage after being hurt.
-chillpenguin.AIRIFRAMES | When enabled Chill Penguin will be invincible until landing on the ground after flinching.
-chillpenguin.DMG_STOMP | Damage taken when stomped on.
-chillpenguin.DMG_BUMP | Damage taken when hit underneath by a block.
-chillpenguin.DMG_PROJ | Damage taken when hit by a projectile.
-chillpenguin.DMG_SELF | Damage taken when this npc is thrown into another.
-chillpenguin.DMG_LAVA | Damage taken when this npc touches lava.
-chillpenguin.DMG_TAIL | Damage taken when hit by a tanooki tail.
-chillpenguin.DMG_SPIN | Damage taken when hit by a spin jump.
-chillpenguin.DMG_SWORD | Damage taken by Link's sword and sword beams.
-chillpenguin.FLINCHDMG | If Chill Penguin takes this amount or more damage in a single hit it'll flinch and take knockback.
+Parameter | Default Values |Comment/Function
+------------ | ------------- | -------------
+chillpenguin.MAXHP | {10, 32}| Chill Penguin's maximum health.
+chillpenguin.IFRAMES | 30 |How long Chill Penguin is invincible to damage after being hurt.
+chillpenguin.AIRIFRAMES | true | When enabled Chill Penguin will be invincible until landing on the ground after flinching.
+chillpenguin.DMG_STOMP | {2, 0, 2, 2, 0, 2} | Damage taken when stomped on.
+chillpenguin.DMG_BUMP | {1, 0, 1, 0, 0, 0} | Damage taken when hit underneath by a block.
+chillpenguin.DMG_PROJ | {2, 0, 2, 1, 0, 1} | Damage taken when hit by a projectile.
+chillpenguin.DMG_SELF | {4, 4, 4, 2, 2, 2} | Damage taken when this npc is thrown into another.
+chillpenguin.DMG_LAVA | {5, 2, 5, 3, 1, 3} | Damage taken when this npc touches lava.
+chillpenguin.DMG_TAIL | {2, 0, 2, 1, 0, 1} | Damage taken when hit by a tanooki tail.
+chillpenguin.DMG_SPIN | {3, 0, 3, 2, 0, 2} | Damage taken when hit by a spin jump.
+chillpenguin.DMG_SWORD | {3, 1, 3, 3, 0, 3} | Damage taken by Link's sword and sword beams.
+chillpenguin.FLINCHDMG | {2, 3, 3, 2, -1, 3} | If Chill Penguin takes this amount or more damage in a single hit it'll flinch and take knockback.
 
 # Animation and Frames
-Parameter | Comment/Function
------------- | -------------
-chillpenguin.IDLESPD | Delay between each frame in Chill Penguin's idle animation
-chillpenguin.FALLFRAME | The frame used when falling, the frame after it is used when facing right.
-chillpenguin.RISEFRAME | The frame used when ascending, the frame after is used when facing right.
-chillpenguin.HURTFRAME | The frame used when hurt or being held by the player, the frame after is used when facing right.
-chillpenguin.JUMPFRAME | The two frames used when jumping, use four frames in total when including facing right frames.
-chillpenguin.PREFRAME | The two frames used when telegraphing many other attacks, uses four in total when including facing right frames.
-chillpenguin.SLIDEFRAME | Frames used when slding, the first frame is for when airborne the second when on the ground uses four in total when including facing right frames.
-chillpenguin.SPITFRAME | Frames used during ice ball spit and ice breath attacks, uses two frames, four if when including facing right frames.
-chillpenguin.PULLYFRAME | The frame used when holding the pully, the frame after is used when facing right.
-chillpenguin.PULLYOFFSET | Offsets the pully holding frame.
+Parameter | Default Values |Comment/Function
+------------ | ------------- | -------------
+chillpenguin.IDLESPD | 10 | Delay between each frame in Chill Penguin's idle animation
+chillpenguin.FALLFRAME | 14 | The frame used when falling, the frame after it is used when facing right.
+chillpenguin.RISEFRAME | 12 | The frame used when ascending, the frame after is used when facing right.
+chillpenguin.HURTFRAME | 16 | The frame used when hurt or being held by the player, the frame after is used when facing right.
+chillpenguin.JUMPFRAME | 8 | The two frames used when jumping, use four frames in total when including facing right frames.
+chillpenguin.PREFRAME | 18 | The two frames used when telegraphing many other attacks, uses four in total when including facing right frames.
+chillpenguin.SLIDEFRAME | 22 | Frames used when slding, the first frame is for when airborne the second when on the ground uses four in total when including facing right frames.
+chillpenguin.SPITFRAME | 26 | Frames used during ice ball spit and ice breath attacks, uses two frames, four if when including facing right frames.
+chillpenguin.PULLYFRAME | 30 | The frame used when holding the pully, the frame after is used when facing right.
+chillpenguin.PULLYOFFSET | {4, 48} | Offsets the pully holding frame.
