@@ -38,7 +38,7 @@ chillpenguin.SLIDESTOPW | 3 | Same as above but in water.
 chillpenguin.SLIDEBREAKER | {4, 60, 90, 188, 226, 293} | List of blocks Chill Penguin can break when using its slide attack.
 chillpenguin.ICEBALL | {4, 4} | The range of ice balls Chill Penguin shoots before ending its attack.
 chillpenguin.ICEBALLSPDX | 5 | The speed of the ice balls Chill Penguin shoots.
-chillpenguin.ICEBALLSPDFLOORX | 0.4 | The speed of the ice balls Chill Penguin shoots that go across the ground.
+chillpenguin.ICEBALLSPDFLOORX | 4 | The speed of the ice balls Chill Penguin shoots that go across the ground.
 chillpenguin.ICEBALLWATERXMULT | 0.5 | Speed multiplier for ice balls when in water.
 chillpenguin.BLIZPOW | 0.4 | The blizzard's push strength.
 chillpenguin.BLIZDUR | 180 | How long the blizzard lasts for.
