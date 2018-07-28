@@ -8,54 +8,54 @@ chillpenguin.GRAVITY = 0.5;
 Now when you open up that level all Chill Penguins will fall much slower and will cover a large distance when jumping.
 
 # Identifiers/ Attack Pattern Parameters
-Parameter | Comment/Function
------------- | -------------
-chillpenguin.PENGID | All npcs with this ID will use Chill Penguin's ai code.
-chillpenguin.ICEBALLID | All npcs with this ID will use the Ice Ball ai code, Chill Penguin will also spit this npc out when using its ice ball attack.
-chillpenguin.STATUEID | All npcs with this ID will use the Ice Statue ai code, Chill Penguin will also spawn this npc when using its ice breath attack.
-chillpenguin.PULLYID | The background object id that Chill Penguin recognizes as a pully.
-chillpenguin.WIDTH | Chill Penguin's physics width.
-chillpenguin.HEIGHT | Chill Penguin's physics height.
-chillpenguin.GRAVITY | Chill Penguin's gravity.
-chillpenguin.GRAVITYW | Same as above but in water.
-chillpenguin.FRICTION | Chill Penguin's friction on ground.
-chillpenguin.FRICTIONWATER | Chill Penguin's friction on the ground in water.
-chillpenguin.FRICTIONAIR | Chill Penguin's friction when airborne.
-chillpenguin.FRICTIONWATERAIR | Chill Penguin's friction when airborne in water.
-chillpenguin.FRICTIONSLIDE | Chill Penguin's friction when using its sliding attack on the ground.
-chillpenguin.FRICTIONSLIDEWATER | Chill Penguin's friction when using its sliding attack on the ground in water.
-chillpenguin.HURTRNDDIR | When set to 1 it makes Chill Penguin get knocked in a random direction when flinching instead of the opposite direction its facing.
-chillpenguin.ATTACKRATIO | Controls the ratio of attacks Chill Penguin uses
-chillpenguin.JUMPHEIGHT | Chill Penguin's jump height when using its leap attack.
-chillpenguin.JUMPHEIGHTW | Same as above but in water.
-chillpenguin.JUMPDISTMULT | Controls how far Chill Penguin goes relative to where it's trying to land when jumping.
-chillpenguin.JUMPDISTMULTW | Same as above but in water.
-chillpenguin.JUMPSEARCHDIST | How far forward Chill Penguin will search for a player to land on when jumping.
-chillpenguin.SLIDESPEED | Speed that Chill Penguin starts at when using its slide attack.
-chillpenguin.SLIDESPEEDW | Same as above but in water.
-chillpenguin.SLIDESTOP | When Chill Penguin's speed reaches this low it'll stop using its slide attack.
-chillpenguin.SLIDESTOPW | Same as above but in water.
-chillpenguin.SLIDEBREAKER | List of blocks Chill Penguin can break when using its slide attack.
-chillpenguin.ICEBALL | The range of ice balls Chill Penguin shoots before ending its attack.
-chillpenguin.ICEBALLSPDX | The speed of the ice balls Chill Penguin shoots.
-chillpenguin.ICEBALLSPDFLOORX | The speed of the ice balls Chill Penguin shoots that go across the ground.
-chillpenguin.ICEBALLWATERXMULT | Speed multiplier for ice balls when in water.
-chillpenguin.BLIZPOW | The blizzard's push strength.
-chillpenguin.BLIZDUR | How long the blizzard lasts for.
-chillpenguin.PULLSEARCHDISTY | How high up Chill Penguin will search for a pully to grab.
-chillpenguin.PULLSEARCHDISTYW | Same as above but in water.
-chillpenguin.PULLYDUR | How long Chill Penguin holds the pully before dropping down.
-chillpenguin.ICEBREATHDUR | How long Chill Penguin uses its ice breath attack.
-chillpenguin.STATUEMAXHP | How many hits it takes for the ice statue to break.
-chillpenguin.STATUEWATERXMULT | Speed multiplier for the ice statue in water.
-chillpenguin.FROZENDUR | If Chill Penguin is frozen this is how long until it breaks out.
-chillpenguin.USEHEALTHBAR | Determines if the health bar graphic should be displayed or not.
-chillpenguin.DESPAWN | Determines if Chill Penguins can despawn when off screen.
+Parameter | Default Values |Comment/Function
+------------ | ------------- | -------------
+chillpenguin.PENGID | 1 | All npcs with this ID will use Chill Penguin's ai code.
+chillpenguin.ICEBALLID | 2 | All npcs with this ID will use the Ice Ball ai code, Chill Penguin will also spit this npc out when using its ice ball attack.
+chillpenguin.STATUEID | 27 | All npcs with this ID will use the Ice Statue ai code, Chill Penguin will also spawn this npc when using its ice breath attack.
+chillpenguin.PULLYID | 152 | The background object id that Chill Penguin recognizes as a pully.
+chillpenguin.WIDTH | 60 | Chill Penguin's physics width.
+chillpenguin.HEIGHT | 68 |Chill Penguin's physics height.
+chillpenguin.GRAVITY | 1.25 | Chill Penguin's gravity.
+chillpenguin.GRAVITYW | 0.66 | Same as above but in water.
+chillpenguin.FRICTION | 8 | Chill Penguin's friction on ground.
+chillpenguin.FRICTIONWATER | 4 | Chill Penguin's friction on the ground in water.
+chillpenguin.FRICTIONAIR | 0.02 | Chill Penguin's friction when airborne.
+chillpenguin.FRICTIONWATERAIR | 0.01 | Chill Penguin's friction when airborne in water.
+chillpenguin.FRICTIONSLIDE | 0.04 | Chill Penguin's friction when using its sliding attack on the ground.
+chillpenguin.FRICTIONSLIDEWATER | 0.01 | Chill Penguin's friction when using its sliding attack on the ground in water.
+chillpenguin.HURTRNDDIR | {0, 0} | When set to 1 it makes Chill Penguin get knocked in a random direction when flinching instead of the opposite direction its facing.
+chillpenguin.ATTACKRATIO | {1, 2, 3, 4, 5} | Controls the ratio of attacks Chill Penguin uses
+chillpenguin.JUMPHEIGHT | -14 | Chill Penguin's jump height when using its leap attack.
+chillpenguin.JUMPHEIGHTW | -7 | Same as above but in water.
+chillpenguin.JUMPDISTMULT | 0.015 | Controls how far Chill Penguin goes relative to where it's trying to land when jumping.
+chillpenguin.JUMPDISTMULTW | 0.01 | Same as above but in water.
+chillpenguin.JUMPSEARCHDIST | 640 | How far forward Chill Penguin will search for a player to land on when jumping.
+chillpenguin.SLIDESPEED | 10 | Speed that Chill Penguin starts at when using its slide attack.
+chillpenguin.SLIDESPEEDW | 5 | Same as above but in water.
+chillpenguin.SLIDESTOP | 4 | When Chill Penguin's speed reaches this low it'll stop using its slide attack.
+chillpenguin.SLIDESTOPW | 3 | Same as above but in water.
+chillpenguin.SLIDEBREAKER | {4, 60, 90, 188, 226, 293} | List of blocks Chill Penguin can break when using its slide attack.
+chillpenguin.ICEBALL | {4, 4} | The range of ice balls Chill Penguin shoots before ending its attack.
+chillpenguin.ICEBALLSPDX | 5 | The speed of the ice balls Chill Penguin shoots.
+chillpenguin.ICEBALLSPDFLOORX | 0.4 | The speed of the ice balls Chill Penguin shoots that go across the ground.
+chillpenguin.ICEBALLWATERXMULT | 0.5 | Speed multiplier for ice balls when in water.
+chillpenguin.BLIZPOW | 0.4 | The blizzard's push strength.
+chillpenguin.BLIZDUR | 180 | How long the blizzard lasts for.
+chillpenguin.PULLSEARCHDISTY | 352 | How high up Chill Penguin will search for a pully to grab.
+chillpenguin.PULLSEARCHDISTYW | 192 | Same as above but in water.
+chillpenguin.PULLYDUR | 100 | How long Chill Penguin holds the pully before dropping down.
+chillpenguin.ICEBREATHDUR | 122 | How long Chill Penguin uses its ice breath attack.
+chillpenguin.STATUEMAXHP | 4 | How many hits it takes for the ice statue to break.
+chillpenguin.STATUEWATERXMULT | 0.5 | Speed multiplier for the ice statue in water.
+chillpenguin.FROZENDUR | 198 | If Chill Penguin is frozen this is how long until it breaks out.
+chillpenguin.USEHEALTHBAR | {0, 1} | Determines if the health bar graphic should be displayed or not.
+chillpenguin.DESPAWN | {1 , 0} | Determines if Chill Penguins can despawn when off screen.
 
 # Damage and Health
 Parameter | Default Values |Comment/Function
 ------------ | ------------- | -------------
-chillpenguin.MAXHP | {10, 32}| Chill Penguin's maximum health.
+chillpenguin.MAXHP | {10, 32} | Chill Penguin's maximum health.
 chillpenguin.IFRAMES | 30 |How long Chill Penguin is invincible to damage after being hurt.
 chillpenguin.AIRIFRAMES | true | When enabled Chill Penguin will be invincible until landing on the ground after flinching.
 chillpenguin.DMG_STOMP | {2, 0, 2, 2, 0, 2} | Damage taken when stomped on.
